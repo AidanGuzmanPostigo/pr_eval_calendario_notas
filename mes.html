@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Notas del mes</title>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <script src="js/app_mes.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Notas de <span id="anno"></span></h1>
+  </header>
+  <main>
+    <section>
+        <h2 class="centrado">Crear nota</h2>
+        <form id="formNota">
+            <label>Título</label><br>
+            <input type="text" id="tituloInput">
+            <br><br>
+            <label>Descripción</label><br>
+            <textarea id="descripcionInput"></textarea>
+            <br><br>
+            <button type="submit" id="save">Guardar nota</button>
+        </form>
+        <div id="errores"></div>
+    </section>
+    <section>
+        <h2 class="centrado">Notas del mes</h2>
+        <div id="listaNotas"></div>
+    </section>
+    <br>
+    <section id="botones">
+      <a href="index.html"><button>Volver al calendario</button></a>
+    </section>
+    </main>
+</body>
+</html>

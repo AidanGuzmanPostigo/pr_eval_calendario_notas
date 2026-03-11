@@ -1,0 +1,51 @@
+h1 {
+    text-align: center;
+}
+#meses {
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+}
+section#meses div{
+    border: solid;
+    padding: .5em;
+    margin: .5em;
+}
+.mesConNota {
+    background-color: #91e89b;
+}
+.mesSinNota{
+    background-color: bisque;
+}
+a, a:hover, a:visited, a:active {
+    text-decoration: none;
+    color: inherit;
+}
+#botones {
+    display: flex;
+    justify-content: center;
+    margin-top: 2em;
+}
+button {
+    padding: 15px 10px;
+    cursor: pointer;
+    margin: .5em;
+}
+#errores {
+    color: red;
+    font-weight: bold;
+    font-size: larger;
+    text-align: center;
+}
+.nota {
+    text-align: center;
+    border: solid black;
+    width: 30%;
+    margin: 1em auto;
+}
+.nota h2 {
+    text-decoration: underline;
+}
+.centrado, #formNota{
+    text-align: center;
+}
